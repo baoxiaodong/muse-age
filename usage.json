@@ -1,10 +1,10 @@
 {
   "plan": "免费版",
-  "weekly_used_percent": 0,
-  "weekly_remaining_percent": 100,
-  "weekly_reset": "2026-11-28T08:44:00+08:00",
-  "weekly_reset_text": "11月28日 08:44",
+  "weekly_used_percent": 12,
+  "weekly_remaining_percent": 88,
+  "weekly_reset": "2026-12-05T08:44:00+08:00",
+  "weekly_reset_text": "12月5日 08:44",
   "extra_tokens_left": "7.9B",
   "extra_used_percent": 0,
-  "updated_at": "2026-11-21T09:46:04+08:00"
+  "updated_at": "2026-12-04T13:14:57+08:00"
 }
